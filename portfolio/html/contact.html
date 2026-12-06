@@ -5,30 +5,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
-    <h1>GET IN TOUCH</h1>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <img src="../image/location.png" alt="Location icon" width="50" height="50">
-    <h2>ADDRESS</h2>
-    <p>
-        5(A) no. road, 18 no. House,<br>
-        Ejab Ismail Mansion, C Block,<br>
-        Bashundhara R/A
-    </p>
+    <main>
+        <h1>GET IN TOUCH</h1>
 
-    <img src="../image/email.jpg" alt="Email icon" width="50" height="50">
-    <h2>EMAIL</h2>
-    <p>symonjihan@gmail.com</p>
+        <img src="../image/location.png" alt="Location icon" width="50" height="50">
+        <h2>ADDRESS</h2>
+        <p>
+            5(A) no. road, 18 no. House,<br>
+            Ejab Ismail Mansion, C Block,<br>
+            Bashundhara R/A
+        </p>
 
-    <img src="../image/phone.jpg" alt="Phone icon" width="50" height="50">
-    <h2>PHONE</h2>
-    <p>+8801746603765</p>
+        <img src="../image/email.jpg" alt="Email icon" width="50" height="50">
+        <h2>EMAIL</h2>
+        <p>symonjihan@gmail.com</p>
 
-    <img src="../image/contact01.png" alt="Contact information" width="200" height="150">
-    <img src="../image/contact02.png" alt="Support, assistance and guidance" width="450" height="250">
+        <img src="../image/phone.jpg" alt="Phone icon" width="50" height="50">
+        <h2>PHONE</h2>
+        <p>+8801746603765</p>
 
+        <img src="../image/contact01.png" alt="Contact information" width="200" height="150">
+        <img src="../image/contact02.png" alt="Support, assistance and guidance" width="450" height="250">
+
+        <hr>
+
+        <h2>SEND A MESSAGE</h2>
+        <form id="contactForm" action="#" method="post">
+            <table>
+                <tr>
+                    <td><label for="name">Name</label></td>
+                    <td><input type="text" id="name" name="name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" id="email" name="email" required></td>
+                </tr>
+                <tr>
+                    <td><label for="subject">Subject</label></td>
+                    <td><input type="text" id="subject" name="subject"></td>
+                </tr>
+                <tr>
+                    <td><label for="message">Message</label></td>
+                    <td><textarea id="message" name="message" rows="6" required></textarea></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>
+                        <button type="submit" id="submitBtn">Send</button>
+                        <button type="reset" id="resetBtn">Clear</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </main>
+
+    <footer>
+        <h6>Copyright</h6>
+        <p>SYMONJIHAN</p>
+    </footer>
 </body>
 
 </html>

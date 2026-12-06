@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #222222;
+    background-color: #f2f2f2;
+    line-height: 1.5;
+    margin: 0;
+}
+
+header {
+    background-color: #1f3a5f;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    border-bottom: 3px solid transparent;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #35598c;
+    border-bottom: 3px solid white;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px 30px;
+    background-color: white;
+    border: 1px solid #cccccc;
+}
+
+h1,
+h2 {
+    color: #1f3a5f;
+}
+
+hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+a {
+    color: #1f3a5f;
+}
+
+main a img {
+    transition: transform 0.3s;
+}
+
+main a img:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    background-color: #1f3a5f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+footer h6,
+footer p {
+    margin: 4px;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 8px;
+    vertical-align: top;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #1f3a5f;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #1f3a5f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #35598c;
+}
+
+#resetBtn {
+    background-color: #777777;
+}
+
+#resetBtn:hover {
+    background-color: #555555;
+}
+
+img {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .2);
+}
